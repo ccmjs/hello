@@ -10,7 +10,7 @@
  */
 export const component = {
   name: "hello",
-  ccm: "././libs/framework/ccm-29.1.0.min.js",
+  ccm: "https://cdn.jsdelivr.net/gh/ccmjs/hello@v1.0.4/libs/framework/ccm-29.1.0.min.js",
   config: {
     name: "World", // Name used in the greeting
   },
