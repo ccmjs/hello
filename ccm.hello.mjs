@@ -1,5 +1,4 @@
 /**
- * @overview
  * Minimal example of a ccmjs component ("hello").
  *
  * Renders a simple greeting using the configured name.
@@ -7,11 +6,11 @@
  * @author André Kless <andre.kless@web.de>
  * @copyright 2025–2026 André Kless
  * @license MIT
- * @version 1.0.3
+ * @version 1.0.4
  */
 export const component = {
   name: "hello",
-  ccm: "././libs/framework/ccm-28.0.0.min.js",
+  ccm: "././libs/framework/ccm-29.1.0.min.js",
   config: {
     name: "World", // Name used in the greeting
   },

@@ -3,6 +3,7 @@
 A minimal example component for the **ccmjs framework**.
 
 This component renders a simple greeting using a configurable name.
+See the [changelog](CHANGELOG.md) for the version history.
 
 ## 🚀 Quick Start
 
@@ -13,7 +14,7 @@ Include ccmjs and start the component:
 <meta charset="UTF-8">
 <body>
 
-<script src="./libs/framework/ccm-28.0.0.min.js"></script>
+<script src="./libs/framework/ccm-29.1.0.min.js"></script>
 
 <script>
 ccm.start("./ccm.hello.mjs", {
@@ -44,7 +45,7 @@ A ccmjs component exports a `component` object:
 ```js
 export const component = {
   name: "hello",
-  ccm: "././libs/framework/ccm-28.0.0.min.js",
+  ccm: "././libs/framework/ccm-29.1.0.min.js",
   config: {
     name: "World"
   },
@@ -75,15 +76,17 @@ You can always:
 
 ## 📦 Usage with CDN (versioned)
 
+Hello 1.0.4 includes ccmjs 29.1.0.
+
 ```html
 <script
-    src="https://cdn.jsdelivr.net/gh/ccmjs/hello@v1.0.3/libs/framework/ccm-28.0.0.min.js"
-    integrity="sha384-HDMeDDgKlR2OFJ3ECMwmA6wknqpfpeCiSZYlUhQaFg9FKrvHJp8MMSwrxibvWJ2G"
+    src="https://cdn.jsdelivr.net/gh/ccmjs/hello@v1.0.4/libs/framework/ccm-29.1.0.min.js"
+    integrity="sha384-+Ra3mH+gwP++yhMqYTOSnzIpDlhdMQINbkbEI8POBy4y7CYFng/c+KxtSJXiLsJA"
     crossorigin="anonymous"
 ></script>
 <script type="module">
   ccm.start(
-      "https://cdn.jsdelivr.net/gh/ccmjs/hello@v1.0.3/ccm.hello-1.0.3.min.mjs#sha384-3dtmKvcukK9126rQXFXN30Fv7nB63v8gghrzE0Ub7pTv6WhvVcqZqwqc0VuGmhmr",
+      "https://cdn.jsdelivr.net/gh/ccmjs/hello@v1.0.4/ccm.hello-1.0.4.min.mjs#sha384-HCdQw8PHeO3C2pfPqsugPoWdlrrq0HxIwal3qKR1/oQfNt/lHiB0spJ39s7pMRcS",
       { name: "Mika" },
       document.body
   );
